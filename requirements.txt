@@ -5,6 +5,7 @@ langchain-community
 python-dotenv
 pypdf
 faiss-cpu
-openai
+langchain-openai
+
 
 
