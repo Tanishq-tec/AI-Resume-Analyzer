@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+python-dotenv
+pypdf
+faiss
