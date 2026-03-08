@@ -24,7 +24,7 @@ st.set_page_config(
 col1,col2=st.columns([1,10])
 
 with col1:
-    st.image("projects/ai resume.png", width=130)
+    st.image("logo.png", width=130)
 
 with col2:
     st.markdown("## AI Resume Analyzer")
@@ -210,4 +210,5 @@ Formatting Rules:
 
     # Show Result
     st.subheader("📊 Resume Analysis Report")
+
     st.markdown(result.replace("\n","<br>"), unsafe_allow_html=True)
