@@ -4,4 +4,6 @@ langchain-core
 langchain-community
 python-dotenv
 pypdf
-faiss
+faiss-cpu
+
+
